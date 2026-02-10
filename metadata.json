@@ -1,0 +1,7 @@
+{
+  "name": "AI Resume Architect",
+  "description": "A powerful, free AI-driven resume builder that allows users to generate ATS-friendly resumes through guided forms or by parsing existing resumes using Gemini. Features multiple professional templates and high-quality PDF exports.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
